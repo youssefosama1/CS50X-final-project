@@ -1,0 +1,14 @@
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    height: 300px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 15px;
+}

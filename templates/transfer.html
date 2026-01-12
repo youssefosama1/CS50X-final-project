@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Transfer
+{% endblock %}
+
+{% block main %}
+
+  <form action="/transfer" method="post">
+    <input autocomplete="off" autofocus name="username" placeholder="To(username)" type="text">
+    <input autocomplete="off" name="cash" placeholder="Cash" type="text">
+    <button type="submit">Transfer</button>
+  </form>
+
+{% endblock %}

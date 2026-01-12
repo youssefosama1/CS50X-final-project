@@ -1,0 +1,14 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Add_cash
+{% endblock %}
+
+{% block main %}
+
+  <form action="/add_cash" method="post">
+    <input autocomplete="off" autofocus name="cash" placeholder="Cash" type="text">
+    <button type="submit" class="form-buttons">Add</button>
+  </form>
+
+{% endblock %}

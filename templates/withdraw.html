@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Withdraw
+{% endblock %}
+
+{% block main %}
+   <form action="/withdraw" method="post">
+    <input autocomplete="off" autofocus name="cash" placeholder="Cash" type="text">
+    <button type="submit">Withdraw</button>
+   </form>
+{% endblock %}

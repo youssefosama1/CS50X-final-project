@@ -1,0 +1,21 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    History
+{% endblock %}
+
+{% block main %}
+   <form action="/history" method="post">
+    <input autocomplete="off" autofocus name="input" placeholder="Search history by date, type, cash or other" type="text">
+    <button type="submit">Search</button>
+   </form>
+
+    {% for row in transactions %}
+       {% if row.type == "transfered" or row.type == "added" %}
+         <p>You {{row.type}} {{usd(row.cash)}} to '{{row.other}}' on ({{row.date}})</p>
+       {% endif %}
+       {% if row.type == "received" or row.type == "withdrew" %}
+         <p>You {{row.type}} {{usd(row.cash)}} from '{{row.other}}' on ({{row.date}})</p>
+       {% endif %}
+    {% endfor %}
+{% endblock %}
